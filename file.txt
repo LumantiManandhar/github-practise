@@ -1,8 +1,1 @@
-my name is lumanti manandhar ls =file
-git init 
-ls -a (hidden folder create)
-clear = ley clear garxa
-git add file.txt ley file paxi a hunxa
-git add 
-git status 
-git comit 
+my name is lumanti manandhar 
